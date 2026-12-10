@@ -2,7 +2,7 @@ plugins {
     id("java")
 }
 
-group = "eu.pmkr"
+group = "eu.niliby"
 version = "1.0.1"
 
 repositories {

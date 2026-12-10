@@ -1,4 +1,4 @@
-package eu.pmkr.pcv;
+package eu.niliby.pcv;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -26,7 +26,7 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 
 @Plugin(id = "process-commands-velocity", name = "Process Commands", version = "1.0.1",
-        url = "https://github.com/pm-k-r/process-commands-velocity", authors = {"pm_k_r"},
+        url = "https://modrinth.com/project/KeBIhOih", authors = {"niliby"},
         description = "Run child processes with custom Velocity commands")
 public final class ProcessCommandsVelocity {
 

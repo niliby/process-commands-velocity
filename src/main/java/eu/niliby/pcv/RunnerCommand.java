@@ -1,4 +1,4 @@
-package eu.pmkr.pcv;
+package eu.niliby.pcv;
 
 import com.velocitypowered.api.command.RawCommand;
 import com.velocitypowered.api.proxy.ConsoleCommandSource;

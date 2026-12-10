@@ -1,4 +1,4 @@
-package eu.pmkr.pcv;
+package eu.niliby.pcv;
 
 record ScriptParameters(
     String name,
